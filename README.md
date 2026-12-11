@@ -4,8 +4,9 @@
 
 # Hedra Downloader PRO
 
-**Fast, ad-free Windows studio to download 4K/8K videos, audio, playlists, subtitles & exact clips.**  
-**برنامج ويندوز سريع وبدون إعلانات لتحميل الفيديوهات بجودة 4K/8K، الصوتيات، البلاي ليست، الترجمة، وقص المقاطع أونلاين بدقة.**
+**Fast, ad-free Windows studio to download 4K/8K videos, audio, playlists, subtitles & exact clips.**
+
+<p dir="rtl" align="center">برنامج ويندوز سريع وبدون إعلانات لتحميل الفيديوهات بجودة عالية، الصوتيات، قوائم التشغيل، الترجمة، وقص المقاطع أونلاين بدقة.</p>
 
 [![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/HedraAleshaa/Hedra-Downloader-PRO-Release/releases/latest)
 [![Version](https://img.shields.io/badge/Version-v4.1.0-34D399?style=for-the-badge&logo=github)](https://github.com/HedraAleshaa/Hedra-Downloader-PRO-Release/releases/latest)
@@ -22,7 +23,7 @@
 
 ---
 
-## 📸 Screenshots / صور من البرنامج
+## 📸 Screenshots
 
 <div align="center">
 
@@ -36,95 +37,92 @@
 
 ---
 
-## ✨ Why Hedra Downloader PRO? / ليه تختار Hedra Downloader PRO؟
+## ✨ Why Hedra Downloader PRO?
 
-- **✂️ Precision Online Clip Trimmer / قص المقاطع أونلاين قبل التحميل:** Cut a 30-second clip from a 2-hour stream or podcast using dual sliders or exact timestamps—without downloading the full file.  
-  *قص جزء محدد بالثانية من أي فيديو طويل أو بث مباشر قبل ما تحمله بالكامل.*
-- **📺 Selective Playlists & Batch Queue / تحميل البلاي ليست والروابط المتعددة:** Pick exact playlist items with checkboxes, range filters (`1-10`), and live size estimates, or paste dozens of links at once in Batch mode.  
-  *اختار فيديوهات محددة من أي قائمة تشغيل مع حساب الحجم التقريبي قبل البدء، أو حمّل عشرات الروابط دفعة واحدة.*
-- **💬 Multi-Language Subtitle Embedding / دمج أكثر من لغة ترجمة:** Embed Arabic + English (and 10+ languages) directly into `MKV`, or export clean `.srt` / `.vtt` files—with automatic clip timestamp syncing.  
-  *حمّل وادمج الترجمة العربية والإنجليزية معاً جوه الفيديو أو كملفات `.srt` منفصلة متزامنة تلقائياً حتى في المقاطع المقصوصة.*
-- **🚫 Zero Browser Ads or Redirects / بدون إعلانات أو مواقع مزعجة:** Desktop-native speed with built-in `FFmpeg`, `FFprobe`, and auto-updating engine—no fake download buttons or popups.  
-  *تجربة سطح مكتب سريعة ونظيفة بدون إعلانات أو صفحات منبثقة، وكل الأدوات مدمجة جاهزة.*
-- **🎨 4 Curated Themes / 4 ثيمات عصرية للعين:** Switch live between **Obsidian Slate**, **Midnight Emerald**, **Carbon Blue**, and **Soft Daylight**.  
-  *تبديل فوري بين 4 ألوان احترافية (ثيمات داكنة وثيم نهاري مريح).*
+- **✂️ Precision Online Clip Trimmer:** Cut a 30-second clip from a 2-hour stream or podcast using dual sliders or exact timestamps—without downloading the full file.
+  <p dir="rtl">قص أي جزء محدد بالثانية من الفيديوهات الطويلة أو البث المباشر قبل التحميل بدون ما تحتاج تنزل الفيديو بالكامل.</p>
+- **📺 Selective Playlists & Batch Queue:** Pick exact playlist items with checkboxes, range filters (`1-10`), and live size estimates, or paste dozens of links at once in Batch mode.
+  <p dir="rtl">اختار فيديوهات محددة من أي قائمة تشغيل مع حساب الحجم التقريبي قبل البدء، أو حمّل عشرات الروابط دفعة واحدة.</p>
+- **💬 Multi-Language Subtitle Embedding:** Embed Arabic + English (and 10+ languages) directly into `MKV`, or export clean `.srt` / `.vtt` files—with automatic clip timestamp syncing.
+  <p dir="rtl">حمّل وادمج الترجمة العربية والإنجليزية معاً جوه الفيديو أو كملفات ترجمة منفصلة متزامنة تلقائياً حتى في المقاطع المقصوصة.</p>
+- **🚫 Zero Browser Ads or Redirects:** Clean, native Windows desktop performance with everything built in—no fake download buttons, popups, or external setup.
+  <p dir="rtl">تجربة سطح مكتب سريعة ونظيفة بدون إعلانات أو صفحات منبثقة، وكل أدوات التشغيل والمعالجة مدمجة وجاهزة.</p>
+- **🎨 4 Curated Themes:** Switch live between **Obsidian Slate**, **Midnight Emerald**, **Carbon Blue**, and **Soft Daylight**.
+  <p dir="rtl">تبديل فوري بين 4 ألوان عصرية مريحة للعين، تشمل ثيمات داكنة وثيم نهاري فاتح.</p>
 
 ---
 
-## ⚖️ Free Trial vs. PRO / مقارنة النسخة المجانية ونسخة PRO
+## ⚖️ Free Trial vs. PRO
 
-| Feature / الميزة | Free Trial / التجربة المجانية | PRO (`200 EGP` Lifetime / مدى الحياة) |
+| Feature | Free Trial | PRO (`200 EGP` Lifetime) |
 | :--- | :---: | :---: |
-| **Video Downloads / تحميل الفيديو** | **5 Videos** total (up to 4K/8K) | **Unlimited / غير محدود** |
-| **Audio Extraction / استخراج الصوت** | **5 Audio** tracks total (MP3, FLAC, WAV, M4A) | **Unlimited / غير محدود** |
-| **Video Quality & Formats / الجودة والصيغ** | Full quality (360p – 8K) | Full quality (360p – 8K) |
-| **Concurrent Downloads / التحميل المتوازي** | Max **2** at once | Up to **5** at once |
-| **Subtitles / الترجمة** | 1 language | **Multi-language** embedding + `.srt` / `.vtt` |
-| **Online Clip Trimmer / قص المقاطع أونلاين** | — | **✔ Included** |
-| **Selective Playlists & Batch / البلاي ليست والدفعات** | — | **✔ Included** |
-| **License & Price / الترخيص والسعر** | **Free / مجاناً** | **200 EGP once** — Lifetime for 1 PC |
+| **Video Downloads** | **5 Videos** total (up to 4K/8K) | **Unlimited** |
+| **Audio Extraction** | **5 Audio** tracks total (`MP3`, `FLAC`, `WAV`, `M4A`) | **Unlimited** |
+| **Video Quality & Formats** | Full quality (`360p` – `8K`) | Full quality (`360p` – `8K`) |
+| **Concurrent Downloads** | Max **2** at once | Up to **5** at once |
+| **Subtitles** | 1 language | **Multi-language** embedding + `.srt` / `.vtt` |
+| **Online Clip Trimmer** | — | **✔ Included** |
+| **Selective Playlists & Batch** | — | **✔ Included** |
+| **License & Price** | **Free** | **200 EGP once** — Lifetime for 1 PC |
+
+<p dir="rtl"><b>ملخص التجربة المجانية:</b> النسخة المجانية تمنحك <b>5 فيديوهات + 5 ملفات صوتية</b> إجمالاً بأعلى جودة حتى 4K/8K، ومع تفعيل <b>PRO</b> مرة واحدة فقط بـ <b>200 جنيه مدى الحياة</b> تفتح التحميل غير المحدود، قص المقاطع أونلاين، قوائم التشغيل، الدفعات، والترجمة المتعددة.</p>
 
 ---
 
-## 🚀 Quick Start (3 Steps) / التشغيل السريع في 3 خطوات
+## 🚀 Quick Start (3 Steps)
 
-1. **Download:** Grab the latest `.zip` from **[Releases](https://github.com/HedraAleshaa/Hedra-Downloader-PRO-Release/releases/latest)** and extract the folder anywhere on your PC.  
-   *حمّل أحدث نسخة من صفحة Releases وفك الضغط في أي فولدر.*
-2. **Launch:** Double-click **`Hedra Downloader PRO.exe`** (`FFmpeg` and the download engine are already bundled—no setup required).  
-   *افتح **`Hedra Downloader PRO.exe`** مباشرة بدون أي تسطيب إضافي.*
-3. **Download:** Paste any link (`Ctrl + V`), pick a 1-Click Preset, and click **⬇ Download**.  
-   *انسخ أي رابط والصقه داخل البرنامج واضغط تحميل.*
+1. **Download:** Grab the latest `.zip` from **[Releases](https://github.com/HedraAleshaa/Hedra-Downloader-PRO-Release/releases/latest)** and extract the folder anywhere on your PC.
+   <p dir="rtl">حمّل أحدث نسخة من صفحة الإصدارات وفك الضغط في أي مجلد على جهازك.</p>
+2. **Launch:** Double-click **`Hedra Downloader PRO.exe`** — everything needed is already bundled inside, with zero setup required.
+   <p dir="rtl">شغّل ملف <span dir="ltr"><b>Hedra Downloader PRO.exe</b></span> مباشرة بدون أي تسطيب أو إضافات خارجية.</p>
+3. **Download:** Paste any link (`Ctrl + V`), pick a 1-Click Preset, and click **⬇ Download**.
+   <p dir="rtl">انسخ أي رابط والصقه داخل البرنامج ثم اضغط تحميل.</p>
 
 > [!NOTE]
-> **Windows SmartScreen Notice / تنبيه Windows SmartScreen:**  
-> Because this indie desktop release is not yet signed with an expensive enterprise EV code-signing certificate, Windows Defender SmartScreen may show *"Windows protected your PC"* on the first launch. Click **`More info`** → **`Run anyway`** to open the app safely.  
-> *لأن البرنامج غير موقع بشهادة شركات مدفوعة، قد يظهر تنبيه Windows SmartScreen في أول تشغيل فقط — اضغط **`More info`** ثم **`Run anyway`** وسيعمل البرنامج بشكل طبيعي وآمن تماماً.*
+> **Windows SmartScreen Notice:** Because this indie desktop release is not yet signed with a commercial enterprise code-signing certificate, Windows Defender SmartScreen may display *"Windows protected your PC"* on the first launch. Click **`More info`** → **`Run anyway`** to open the app safely.
+> <p dir="rtl"><b>تنبيه الحماية عند أول تشغيل:</b> لأن البرنامج جديد وغير موقع بشهادة شركات مدفوعة، قد يظهر تنبيه <span dir="ltr">Windows SmartScreen</span> في المرة الأولى فقط — اضغط <span dir="ltr"><b>More info</b></span> ثم <span dir="ltr"><b>Run anyway</b></span> وسيعمل البرنامج بشكل طبيعي وآمن تماماً.</p>
 
 ---
 
-## 🔑 How to Activate PRO / طريقة تفعيل نسخة PRO
+## 🔑 How to Activate PRO
 
-1. Click **`⭐ Activate PRO`** in the bottom-left sidebar of the app.  
-   *اضغط على **`⭐ Activate PRO`** في القائمة الجانبية بالبرنامج.*
-2. Copy your **`Device Code`** (`XXXX-XXXX-XXXX`) or click **`Order via WhatsApp`** directly inside the window (`+201043047912`).  
-   *انسخ **`Device Code`** أو اضغط **`Order via WhatsApp`** مباشرة من نافذة التفعيل.*
-3. Pay **200 EGP** once via **InstaPay** or **Vodafone Cash**, paste the activation key you receive, and click **`Activate`** — PRO unlocks **instantly** with no restart required.  
-   *حوّل **200 جنيه** مرة واحدة عن طريق **إنستاباي (InstaPay)** أو **فودافون كاش (Vodafone Cash)**، والصق كود التفعيل ليتم فتح كل المميزات فوراً.*
+1. Click **`⭐ Activate PRO`** in the bottom-left sidebar of the app.
+   <p dir="rtl">اضغط على زر التفعيل <span dir="ltr"><b>Activate PRO</b></span> في أسفل القائمة الجانبية بالبرنامج.</p>
+2. Copy your **`Device Code`** (`XXXX-XXXX-XXXX`) or click **`Order via WhatsApp`** directly inside the window (`+201043047912`).
+   <p dir="rtl">انسخ رمز الجهاز <span dir="ltr"><b>Device Code</b></span> أو اضغط مباشرة على <span dir="ltr"><b>Order via WhatsApp</b></span> من داخل نافذة التفعيل.</p>
+3. Pay **200 EGP** once via **InstaPay** or **Vodafone Cash**, paste the activation key you receive, and click **`Activate`** — PRO unlocks **instantly** with no restart required.
+   <p dir="rtl">حوّل <b>200 جنيه</b> مرة واحدة عن طريق <b>إنستاباي</b> أو <b>فودافون كاش</b>، والصق كود التفعيل ليتم فتح جميع مميزات <span dir="ltr">PRO</span> فوراً بدون إعادة تشغيل.</p>
 
 ---
 
-## ❓ FAQ / الأسئلة الشائعة
+## ❓ FAQ
 
 <details>
-<summary><b>1. Is it safe? Why does Windows SmartScreen show a warning? / هل البرنامج آمن؟ وليه بيظهر تنبيه SmartScreen؟</b></summary>
+<summary><b>1. Is it safe? Why does Windows SmartScreen show a warning? — هل البرنامج آمن؟ ولماذا يظهر تنبيه الحماية؟</b></summary>
 <br />
-Yes. The app runs locally on your PC with bundled <code>FFmpeg</code>, <code>FFprobe</code>, and <code>yt-dlp</code>. Windows SmartScreen displays a generic warning for any new Windows executable that hasn't paid for a commercial EV certificate or accumulated global download reputation yet. Click <b>More info → Run anyway</b> once and Windows will remember your choice.
-<br /><br />
-<i>نعم، البرنامج آمن تماماً ويعمل محلياً على جهازك. رسالة SmartScreen تظهر لأي برنامج مستقل جديد لا يملك شهادة توقيع تجارية مدفوعة — اضغط <b>More info</b> ثم <b>Run anyway</b> في أول مرة فقط.</i>
+<p>Yes. Hedra Downloader PRO runs completely locally on your Windows PC with zero adware or hidden background services. Windows SmartScreen displays a generic warning for any new independent executable that has not yet accumulated global download reputation or a commercial certificate. Click <b>More info → Run anyway</b> once and Windows will remember your choice.</p>
+<p dir="rtl">نعم، البرنامج آمن تماماً ويعمل محلياً على جهازك بدون إعلانات أو عمليات خفية. رسالة الحماية تظهر تلقائياً لأي برنامج مستقل جديد لا يملك شهادة توقيع تجارية مدفوعة — اضغط <span dir="ltr"><b>More info → Run anyway</b></span> في أول تشغيل فقط.</p>
 </details>
 
 <details>
-<summary><b>2. Does PRO work offline? / هل التفعيل بيشتغل بدون إنترنت؟</b></summary>
+<summary><b>2. Does PRO work offline? — هل نسخة PRO تعمل بدون إنترنت؟</b></summary>
 <br />
-Yes. License verification uses offline Ed25519 cryptography tied to your PC's hardware code. Once activated, your PRO features stay unlocked even without internet access (an internet connection is only needed to download media).
-<br /><br />
-<i>نعم، التحقق من الترخيص يتم محلياً بالكامل بتشفير Ed25519 بدون الحاجة لسيرفرات أو إنترنت لتشغيل مميزات الـ PRO.</i>
+<p>Yes. Once activated, your PRO features stay unlocked 100% offline. An internet connection is only needed when you want to fetch or download media.</p>
+<p dir="rtl">نعم، بمجرد تفعيل البرنامج تظل جميع مميزات <span dir="ltr">PRO</span> مفتوحة وتعمل بشكل كامل بدون إنترنت. الاتصال بالإنترنت مطلوب فقط عند فحص أو تحميل الفيديوهات والملفات.</p>
 </details>
 
 <details>
-<summary><b>3. Can I move my license to another PC? / هل ينفع أنقل الترخيص لجهاز تاني؟</b></summary>
+<summary><b>3. Can I move my license to another PC? — هل يمكن نقل الترخيص إلى جهاز آخر؟</b></summary>
 <br />
-Each lifetime license (<b>200 EGP</b>) is bound to <b>1 PC</b> via its unique Device Code. If you upgrade your hardware or switch PCs, message us on <a href="https://wa.me/201043047912">WhatsApp (+201043047912)</a> with your original order details for assistance.
-<br /><br />
-<i>الترخيص مرتبط بجهاز واحد مدى الحياة مقابل 200 جنيه. لو غيرت جهازك تواصل معنا على واتساب برقم طلبك القديم لمساعدتك.</i>
+<p>Each lifetime license (<b>200 EGP</b>) is bound to <b>1 PC</b>. If you upgrade your hardware or switch computers, message us on <a href="https://wa.me/201043047912">WhatsApp (+201043047912)</a> with your original order details for assistance.</p>
+<p dir="rtl">الترخيص مخصص لجهاز واحد مدى الحياة مقابل 200 جنيه. إذا قمت بتغيير جهازك أو تحديثه، تواصل معنا على واتساب وأرسل بيانات طلبك القديم لمساعدتك.</p>
 </details>
 
 <details>
-<summary><b>4. How do I update <code>yt-dlp</code> inside the app? / إزاي أحدث محرك التحميل (yt-dlp) جوه البرنامج؟</b></summary>
+<summary><b>4. How do I keep the app working when websites change? — كيف أحدث المحرك إذا تغيرت المواقع؟</b></summary>
 <br />
-The app automatically checks for download engine updates at startup and shows a 1-click update banner whenever a newer version is available. You can also trigger an update anytime from <b>Settings → Update Engine</b> without re-downloading the whole app.
-<br /><br />
-<i>البرنامج بيفحص التحديثات تلقائياً عند الفتح، وتقدر تحدث المحرك في أي وقت بضغطة واحدة من <b>Settings → Update Engine</b> بدون تحميل البرنامج من جديد.</i>
+<p>The app automatically checks for download engine updates at startup and shows a 1-click update banner whenever a newer version is ready. You can also update anytime from <b>Settings → Update Engine</b> without reinstalling the app.</p>
+<p dir="rtl">البرنامج يفحص تحديثات محرك التحميل تلقائياً عند التشغيل ويعرض إشعاراً للتحديث بضغطة واحدة. كما يمكنك التحديث في أي وقت من <span dir="ltr"><b>Settings → Update Engine</b></span> بدون إعادة تثبيت البرنامج.</p>
 </details>
 
 ---
